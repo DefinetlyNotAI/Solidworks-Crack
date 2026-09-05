@@ -11,8 +11,7 @@ You can download the required files from:
 - **[SolidWorks 2023](https://getintopc.com/softwares/analysis/solidworks-2023-free-download/)**  
 - **[SolidWorks 2021](https://getintopc.com/softwares/3d-cad/solidworks-2021-free-download/)** (Tested for this guide)
 
-> Credit to @mathe-man in #54 for the link to the 2026 install
-
+> Credit to [@mathe-man](https://github.com/mathe-man) in issue [#54](https://github.com/DefinetlyNotAI/Solidworks-Crack/issues/54) for the link to the 2026 install
 
 > [!IMPORTANT] 
 > This guide is based on the 2021 version, so newer versions may have slight differences. If you face major issues, open an **Issue**!  
