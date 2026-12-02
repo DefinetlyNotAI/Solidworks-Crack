@@ -6,9 +6,11 @@
 
 ## Where to Download SolidWorks?  
 You can download the required files from:
-- **[SolidWorks 2026](https://getintopc.com/softwares/3d-designing/solidworks-2026-free-download/)**
-- **[SolidWorks 2024](https://getintopc.com/softwares/3d-cad/solidworks-2024-free-download/)**  
-- **[SolidWorks 2023](https://getintopc.com/softwares/analysis/solidworks-2023-free-download/)**  
+- **[SolidWorks 2026](https://getintopc.com/softwares/3d-designing/solidworks-2026-free-download/)** (Not tested for this guide)
+- **[SolidWorks 2025](https://getintopc.com/softwares/3d-cad/solidworks-2025-free-download/)** (Tested for this guide)
+- **[SolidWorks 2024](https://getintopc.com/softwares/3d-cad/solidworks-2024-free-download/)** (Not tested for this guide)
+- **[SolidWorks 2023](https://getintopc.com/softwares/analysis/solidworks-2023-free-download/)** (Tested for this guide)
+- **[SolidWorks 2022](https://getintopc.com/softwares/solidworks-2022-free-download-6999973/)** (Not tested for this guide)
 - **[SolidWorks 2021](https://getintopc.com/softwares/3d-cad/solidworks-2021-free-download/)** (Tested for this guide)
 
 > Credit to [@mathe-man](https://github.com/mathe-man) in issue [#54](https://github.com/DefinetlyNotAI/Solidworks-Crack/issues/54) for the link to the 2026 install
@@ -57,6 +59,7 @@ Do note, this is based on the 2021 version of solidworks, and has been tested on
 - This issue is **not caused by me** but by the software host.
 
 > Apparently a valid fix can be done with the following:
+> 
 > "The application required netapi32.dll. You can obtain it through the Composer, then copy the file into the Program Files -> SolidWorks Corp -> SolidWorks directory. After that, launch SOLIDWORKS while disconnected from the internet."
 > > Credit to [@Ahmadjerj](https://github.com/Ahmadjerj) in issue [#4](https://github.com/DefinetlyNotAI/Solidworks-Crack/issues/4#issuecomment-4005480541)
 
